@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clue Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="page1">
+    <div class="container">
+        <h1>Clue: Our happiest midnight</h1>
+        <form id="passwordForm">
+            <input type="password" id="password" placeholder="Enter password..." required>
+            <button type="submit">Proceed</button>
+        </form>
+        <p id="error" class="error hidden">Oops! Wrong password. Try again, love!</p>
+    </div>
+    <script>
+        document.getElementById('passwordForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const pwd = document.getElementById('password').value;
+            if (pwd === '0409') {
+                window.location.href = 'page2.html';
+            } else {
+                document.getElementById('error').classList.remove('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
